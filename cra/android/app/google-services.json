@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "769324723654",
+    "project_id": "mad-cra-project",
+    "storage_bucket": "mad-cra-project.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:769324723654:android:4fee7f35287d5349fad6c7",
+        "android_client_info": {
+          "package_name": "com.example.cra"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBO1fuD97pGuIEutuh5Eob-5xQ2r8okTjI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
